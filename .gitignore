@@ -1,0 +1,17 @@
+# Claude
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
